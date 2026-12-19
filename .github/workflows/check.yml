@@ -1,0 +1,19 @@
+name: Timing regression
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Run standard-library tests
+        run: python3 -B -m unittest -v
+      - name: Check generated figure
+        run: python3 -B figure.py --check

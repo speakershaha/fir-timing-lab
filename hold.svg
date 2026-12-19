@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="550" viewBox="0 0 1080 550" role="img" aria-labelledby="title desc">
+<title id="title">Hold slack by uncertainty and buffer setting</title>
+<desc id="desc">10 ps, buffer False: mixed -3, paired +2 ps. 13 ps, buffer False: mixed -6, paired -1 ps. 13 ps, buffer True: mixed -1, paired +4 ps</desc>
+<rect x="0" y="0" width="1080" height="550" fill="#f7fafb"/>
+<rect x="0" y="0" width="1080" height="98" fill="#132e40"/>
+<text x="34" y="43" fill="#ffffff" font-family="Arial, sans-serif" font-size="32" font-weight="700" text-anchor="start">One path, two hold verdicts</text>
+<text x="35" y="76" fill="#cee1ec" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Negative slack fails. Each pair uses the same input transitions.</text>
+<text x="1044" y="42" fill="#7cdec6" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="end">SYNTHETIC MODEL</text>
+<text x="1044" y="74" fill="#ffffff" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end">Hold slack in ps</text>
+<rect x="20" y="148" width="1040" height="104" fill="#ffffff"/>
+<text x="36" y="192" fill="#132e40" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">10 ps</text>
+<text x="36" y="223" fill="#466174" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Original</text>
+<text x="202" y="185" fill="#132e40" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Mixed edges</text>
+<rect x="589" y="166" width="129" height="24" fill="#b53e2c"/>
+<text x="579" y="185" fill="#b53e2c" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end">-3</text>
+<text x="202" y="230" fill="#132e40" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">Paired edges</text>
+<rect x="718" y="211" width="86" height="24" fill="#007362"/>
+<text x="814" y="230" fill="#007362" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">+2</text>
+<rect x="20" y="262" width="1040" height="104" fill="#e9f0f4"/>
+<text x="36" y="306" fill="#132e40" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">13 ps</text>
+<text x="36" y="337" fill="#466174" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Original</text>
+<text x="202" y="299" fill="#132e40" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Mixed edges</text>
+<rect x="460" y="280" width="258" height="24" fill="#b53e2c"/>
+<text x="450" y="299" fill="#b53e2c" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end">-6</text>
+<text x="202" y="344" fill="#132e40" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">Paired edges</text>
+<rect x="675" y="325" width="43" height="24" fill="#b53e2c"/>
+<text x="665" y="344" fill="#b53e2c" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end">-1</text>
+<rect x="20" y="376" width="1040" height="104" fill="#ffffff"/>
+<text x="36" y="420" fill="#132e40" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start">13 ps</text>
+<text x="36" y="451" fill="#466174" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start">Buffered</text>
+<text x="202" y="413" fill="#132e40" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Mixed edges</text>
+<rect x="675" y="394" width="43" height="24" fill="#b53e2c"/>
+<text x="665" y="413" fill="#b53e2c" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end">-1</text>
+<text x="202" y="458" fill="#132e40" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">Paired edges</text>
+<rect x="718" y="439" width="172" height="24" fill="#007362"/>
+<text x="900" y="458" fill="#007362" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start">+4</text>
+<text x="36" y="132" fill="#466174" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">Uncertainty</text>
+<text x="202" y="132" fill="#466174" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">Calculation</text>
+<text x="460" y="132" fill="#466174" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">-6</text>
+<rect x="459" y="139" width="2" height="8" fill="#466174"/>
+<text x="546" y="132" fill="#466174" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">-4</text>
+<rect x="545" y="139" width="2" height="8" fill="#466174"/>
+<text x="632" y="132" fill="#466174" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">-2</text>
+<rect x="631" y="139" width="2" height="8" fill="#466174"/>
+<text x="718" y="132" fill="#466174" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<rect x="717" y="139" width="2" height="8" fill="#466174"/>
+<text x="804" y="132" fill="#466174" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">+2</text>
+<rect x="803" y="139" width="2" height="8" fill="#466174"/>
+<text x="890" y="132" fill="#466174" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">+4</text>
+<rect x="889" y="139" width="2" height="8" fill="#466174"/>
+<text x="976" y="132" fill="#466174" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">+6</text>
+<rect x="975" y="139" width="2" height="8" fill="#466174"/>
+<rect x="717" y="145" width="2" height="336" fill="#132e40"/>
+<text x="36" y="524" fill="#132e40" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start">Worst paired slack</text>
+<text x="244" y="524" fill="#466174" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start">Use arrival and hold from the same transition, then take the minimum.</text>
+</svg>
