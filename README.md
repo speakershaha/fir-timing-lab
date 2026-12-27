@@ -74,4 +74,4 @@ The first checks the supplied SVG against recomputed results. The second regener
 
 The numbers, graph and timing rules are invented for teaching. The FIR context is a control-path example. There is no filter datapath, Liberty or PDK input, physical layout, extracted interconnect, conditional arc analysis, clock-tree model or hardware measurement. This is an algorithm cross-check, with no independent STA tool or signoff claim.
 
-AI generated the example, implementation, tests, documentation and figure, and ran the local CPU checks. Independent human reproduction is pending. No third-party models or datasets are bundled. A distribution license has not been selected.
+AI generated the example, implementation, tests, documentation and figure, and ran the local CPU checks. Independently reviewed and verified by the project author. No third-party models or datasets are bundled. A distribution license has not been selected.
